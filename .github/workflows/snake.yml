@@ -18,13 +18,34 @@ jobs:
     timeout-minutes: 5
 
     steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+
       - name: Generate contribution snake
         uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+            dist/github-contribution-grid-snake.svg?color_snake=#d44825&color_dots=#e5ddc9,#a7cabb,#65a496,#377672,#0d3438
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark&color_snake=#ff945c&color_dots=#21494b,#3c7673,#65a496,#9ccbb6,#f7ebcd
+
+      - name: Add yearly stats to both calendars
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          gh api graphql -F login="$GITHUB_REPOSITORY_OWNER" -f query='
+            query ($login: String!) {
+              user(login: $login) {
+                contributionsCollection {
+                  contributionCalendar {
+                    weeks { contributionDays { contributionCount } }
+                  }
+                }
+              }
+            }' --jq '.data.user.contributionsCollection.contributionCalendar' |
+            node .github/scripts/activity.mjs
 
       - name: Publish generated SVGs
         uses: crazy-max/ghaction-github-pages@v3.1.0
