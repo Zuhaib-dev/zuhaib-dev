@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="180" viewBox="0 0 150 180">
+<title>MongoDB</title>
+<path d="M0 0h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3Z" fill="#f8ebce" stroke="#ceb992" stroke-width="1.4"/>
+<path d="M10 10H140V170H10Z" fill="#f6b761"/>
+<path fill="#0d3438" transform="translate(26 26)" d="M0-8 2-2 8 0 2 2 0 8-2 2-8 0-2-2Z"/><path fill="#0d3438" transform="translate(124 26)" d="M0-8 2-2 8 0 2 2 0 8-2 2-8 0-2-2Z"/>
+<g transform="translate(75 67)"><path fill="#0d3438" d="M0-49C-1-38-24-27-21 0Q-18 22-3 34L-1 46H3V34Q22 16 22-4C22-28 5-32 0-49Z"/><path fill="#f6b761" d="M1-24Q-4 4-1 34L2 34Z"/></g>
+<path d="M10 101L35 110 42 108 63 120 96 113 106 107 114 109 140 94V130H10Z" fill="#b94027" opacity=".45"/>
+<path d="M10 114L24 111 32 119 63 123 74 121 101 123 116 115 140 110V130H10Z" fill="#b94027" opacity=".75"/>
+<path d="M10 129H140V170H10Z" fill="#f8ebce"/>
+<g transform="translate(75 0)"><text x="0" y="160" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#0d3438" font-size="26" letter-spacing="-0.65" text-anchor="middle">MongoDB</text></g>
+</svg>

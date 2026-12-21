@@ -7,9 +7,9 @@
   <a href="https://x.com/xuhaib_x9">X</a>
 </p>
 
-I’m **Zuhaib**, a full-stack developer in **Srinagar, Kashmir**. I use TypeScript, React, Next.js and Node.js.
+I’m **Zuhaib**, a full-stack developer from **Srinagar, Kashmir**. I build web apps and the tools I use to debug them.
 
-I built [Traceora](https://github.com/Zuhaib-dev/traceora) because I got tired of jumping between console logs and the Network tab to follow a single click. Sometimes I just want to see if I can [make a map ripple under your cursor](https://flourish-ui.vercel.app/components/contour-flow).
+I made [Traceora](https://github.com/Zuhaib-dev/traceora) because I got tired of switching between console logs and the Network tab to follow a single click. Sometimes I just want to see if I can [make a map ripple under your cursor](https://flourish-ui.vercel.app/components/contour-flow).
 
 ## Selected work
 
@@ -17,19 +17,19 @@ I built [Traceora](https://github.com/Zuhaib-dev/traceora) because I got tired o
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Zuhaib-dev/HealOS"><img src="./assets/healos.svg" width="100%" alt="HealOS" /></a>
-      <p>Hospital software for appointments, records and billing. Each doctor’s schedule accounts for both walk-ins and online bookings.</p>
+      <p>Hospital staff can fit walk-ins around online bookings, look up a patient’s records and prepare a bill after the visit.</p>
       <a href="https://healos-theta.vercel.app/">Open HealOS</a> &nbsp;·&nbsp; <a href="https://github.com/Zuhaib-dev/HealOS">Code</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/Zuhaib-dev/rydex"><img src="./assets/rydex.svg" width="100%" alt="Rydex" /></a>
-      <p>Book a bike for yourself or a truck for a delivery. Rydex finds a nearby driver and shows you where they are on a live map.</p>
+      <p>Book a bike for yourself or a truck for a delivery. Rydex finds a driver nearby and shows their location on a live map.</p>
       <a href="https://rydexx.netlify.app/">Open Rydex</a> &nbsp;·&nbsp; <a href="https://github.com/Zuhaib-dev/rydex">Code</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Zuhaib-dev/traceora"><img src="./assets/traceora.svg" width="100%" alt="Traceora" /></a>
-      <p>See which API calls and database queries a click triggered in a React app. One trace ID connects the browser and server logs.</p>
+      <p>Follow a click in a React app through the API to the database. A shared trace ID puts every step on one timeline.</p>
       <a href="https://traceora-web.vercel.app/docs">Read the docs</a> &nbsp;·&nbsp; <a href="https://github.com/Zuhaib-dev/traceora">Code</a>
     </td>
     <td width="50%" valign="top">
@@ -39,6 +39,23 @@ I built [Traceora](https://github.com/Zuhaib-dev/traceora) because I got tired o
     </td>
   </tr>
 </table>
+
+## My stack
+
+I use TypeScript with React, Next.js and Node.js. Each stamp opens a file from one of my projects.
+
+<p align="center">
+  <a href="https://github.com/Zuhaib-dev/traceora/blob/main/packages/core/src/EventStore.ts" title="Traceora’s event store"><img src="./assets/stack/typescript.svg" width="74" alt="TypeScript – Traceora’s event store" /></a>
+  <a href="https://github.com/Zuhaib-dev/traceora/blob/main/packages/react/src/TraceoraProvider.tsx" title="Traceora’s React provider"><img src="./assets/stack/react.svg" width="74" alt="React – Traceora’s React provider" /></a>
+  <a href="https://github.com/Zuhaib-dev/rydex/blob/main/rydexx/src/app/api/vehicles/nearby/route.ts" title="Rydex’s nearby vehicle search"><img src="./assets/stack/nextjs.svg" width="74" alt="Next.js – Rydex’s nearby vehicle search" /></a>
+  <a href="https://github.com/Zuhaib-dev/Flourish-UI/blob/main/habit-checklist/components/ui/habit-checklist.tsx" title="Flourish UI’s habit checklist"><img src="./assets/stack/tailwind.svg" width="74" alt="Tailwind CSS – Flourish UI’s habit checklist" /></a>
+  <a href="https://github.com/Zuhaib-dev/Flourish-UI/blob/main/bloom-select/components/bloom-select.tsx" title="Flourish UI’s Bloom Select"><img src="./assets/stack/motion.svg" width="74" alt="Motion – Flourish UI’s Bloom Select" /></a>
+  <a href="https://github.com/Zuhaib-dev/traceora/blob/main/packages/node/src/context.ts" title="Traceora’s request context"><img src="./assets/stack/node.svg" width="74" alt="Node.js – Traceora’s request context" /></a>
+  <a href="https://github.com/Zuhaib-dev/HealOS/blob/main/server/src/app.ts" title="The HealOS API"><img src="./assets/stack/express.svg" width="74" alt="Express – The HealOS API" /></a>
+  <a href="https://github.com/Zuhaib-dev/HealOS/blob/main/server/src/models/appointment.model.ts" title="The HealOS appointment model"><img src="./assets/stack/mongodb.svg" width="74" alt="MongoDB – The HealOS appointment model" /></a>
+  <a href="https://github.com/Zuhaib-dev/rydex/blob/main/socketServer/src/handlers/redisSub.ts" title="Rydex’s booking event subscriber"><img src="./assets/stack/redis.svg" width="74" alt="Redis – Rydex’s booking event subscriber" /></a>
+  <a href="https://github.com/Zuhaib-dev/rydex/blob/main/socketServer/index.ts" title="Rydex’s live trip server"><img src="./assets/stack/socketio.svg" width="74" alt="Socket.IO – Rydex’s live trip server" /></a>
+</p>
 
 ## Terminal portfolio
 

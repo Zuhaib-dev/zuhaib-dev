@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="180" viewBox="0 0 150 180">
+<title>Tailwind CSS</title>
+<path d="M0 0h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3Z" fill="#f8ebce" stroke="#ceb992" stroke-width="1.4"/>
+<path d="M10 10H140V170H10Z" fill="#34736d"/>
+<path fill="#fff1d2" transform="translate(26 26)" d="M0-8 2-2 8 0 2 2 0 8-2 2-8 0-2-2Z"/><path fill="#fff1d2" transform="translate(124 26)" d="M0-8 2-2 8 0 2 2 0 8-2 2-8 0-2-2Z"/>
+<g transform="translate(75 67)"><path fill="#fff1d2" d="M-1-31C-14-31-22-24-25-12Q-18-22-7-18C-2-16 3-3 19-3Q40-3 46-23Q37-11 26-16C18-21 15-31-1-31ZM-24 0C-37 0-44 7-48 20Q-40 10-30 14C-24 16-19 29-3 29Q17 29 23 9Q14 20 4 16C-5 12-8 0-24 0Z"/></g>
+<path d="M10 101L35 110 42 108 63 120 96 113 106 107 114 109 140 94V130H10Z" fill="#afdbbf" opacity=".45"/>
+<path d="M10 114L24 111 32 119 63 123 74 121 101 123 116 115 140 110V130H10Z" fill="#afdbbf" opacity=".75"/>
+<path d="M10 129H140V170H10Z" fill="#f8ebce"/>
+<g transform="translate(75 0)"><text x="0" y="160" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#0d3438" font-size="26" letter-spacing="-0.65" text-anchor="middle">Tailwind</text></g>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="180" viewBox="0 0 150 180">
+<title>Node.js</title>
+<path d="M0 0h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3Z" fill="#f8ebce" stroke="#ceb992" stroke-width="1.4"/>
+<path d="M10 10H140V170H10Z" fill="#afdbbf"/>
+<path fill="#0d3438" transform="translate(26 26)" d="M0-8 2-2 8 0 2 2 0 8-2 2-8 0-2-2Z"/><path fill="#0d3438" transform="translate(124 26)" d="M0-8 2-2 8 0 2 2 0 8-2 2-8 0-2-2Z"/>
+<g transform="translate(75 67)"><path d="M0-44 38-22V22L0 44-38 22V-22Z" fill="none" stroke="#0d3438" stroke-width="5"/><path fill="#0d3438" d="M-10-9V15Q-10 32-30 22V15Q-16 22-16 15V-9Z"/><path fill="#0d3438" d="M26-1H19C19-8 5-7 5-2S27-2 27 9C27 21-2 23-2 8H5C6 15 20 14 20 9C20 4-2 5-2-2C-2-15 26-15 26-1Z"/></g>
+<path d="M10 101L35 110 42 108 63 120 96 113 106 107 114 109 140 94V130H10Z" fill="#34736d" opacity=".45"/>
+<path d="M10 114L24 111 32 119 63 123 74 121 101 123 116 115 140 110V130H10Z" fill="#34736d" opacity=".75"/>
+<path d="M10 129H140V170H10Z" fill="#f8ebce"/>
+<g transform="translate(75 0)"><text x="0" y="160" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#0d3438" font-size="26" letter-spacing="-0.65" text-anchor="middle">Node.js</text></g>
+</svg>

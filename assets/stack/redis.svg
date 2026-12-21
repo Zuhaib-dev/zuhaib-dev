@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="150" height="180" viewBox="0 0 150 180">
+<title>Redis</title>
+<path d="M0 0h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3h3a4.5 4.5 0 0 0 9 0h3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3v3a4.5 4.5 0 0 0 0 9v3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3h-3a4.5 4.5 0 0 0-9 0h-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3v-3a4.5 4.5 0 0 0 0-9v-3Z" fill="#f8ebce" stroke="#ceb992" stroke-width="1.4"/>
+<path d="M10 10H140V170H10Z" fill="#ed6b41"/>
+<path fill="#0d3438" transform="translate(26 26)" d="M0-8 2-2 8 0 2 2 0 8-2 2-8 0-2-2Z"/><path fill="#0d3438" transform="translate(124 26)" d="M0-8 2-2 8 0 2 2 0 8-2 2-8 0-2-2Z"/>
+<g transform="translate(75 67)"><path fill="#0d3438" d="M-43 14 0 30 43 14V23L0 40-43 23ZM-43-3 0 13 43-3V6L0 23-43 6ZM-43-19 0-36 43-19V-10L0 6-43-10Z"/><path fill="#ed6b41" d="M-12-27L-2-31 8-27-2-23ZM-25-19L-15-23-5-19-15-15ZM8-17L24-24 24-12Z"/><circle cx="-1" cy="-11" r="4" fill="#ed6b41"/></g>
+<path d="M10 101L35 110 42 108 63 120 96 113 106 107 114 109 140 94V130H10Z" fill="#b94027" opacity=".45"/>
+<path d="M10 114L24 111 32 119 63 123 74 121 101 123 116 115 140 110V130H10Z" fill="#b94027" opacity=".75"/>
+<path d="M10 129H140V170H10Z" fill="#f8ebce"/>
+<g transform="translate(75 0)"><text x="0" y="160" font-family="Arial, Helvetica, sans-serif" font-weight="700" fill="#0d3438" font-size="26" letter-spacing="-0.65" text-anchor="middle">Redis</text></g>
+</svg>
